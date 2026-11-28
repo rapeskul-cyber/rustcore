@@ -1,0 +1,12 @@
+[Unit]
+Description=9Router Rust fast-path proxy (auth/ratelimit/SSE pass -> Node 20127)
+After=network.target
+
+[Service]
+ExecStart=/home/agentuser/rustcore/rustcore/target/release/rustcore
+Restart=always
+RestartSec=2
+User=agentuser
+
+[Install]
+WantedBy=multi-user.target
